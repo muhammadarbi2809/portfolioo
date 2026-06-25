@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <title>Muhammad Arbi — Cinematic Portfolio</title>
+    <meta name="description" content="A cinematic exhibition of Muhammad Arbi — a young, award-winning developer from Karachi. The youngest in the room, rarely the quietest mind." />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <!-- Analytics: only injected when Manus provides the env vars at build time.
+         On external hosts (e.g. Vercel) these placeholders stay literal, so we skip it. -->
+    <script type="module">
+      const ep = "%VITE_ANALYTICS_ENDPOINT%";
+      const id = "%VITE_ANALYTICS_WEBSITE_ID%";
+      if (!ep.startsWith("%") && !id.startsWith("%")) {
+        const s = document.createElement("script");
+        s.defer = true;
+        s.src = ep + "/umami";
+        s.setAttribute("data-website-id", id);
+        document.body.appendChild(s);
+      }
+    </script>
+  </body>
+
+</html>
